@@ -1,0 +1,3 @@
+cryptography>=42,<48
+argon2-cffi>=23,<27
+pytest>=8,<10
