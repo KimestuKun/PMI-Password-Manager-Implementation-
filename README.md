@@ -3,6 +3,19 @@ Build a secure application that lets a user store and retrieve passwords while e
 
 # SecureVault — Python Password Manager
 
+## Installation Instructions
+To use the application, extract the php zip onto a user profile, have ubuntu installed open an ubuntu terminal and run the below:
+cd "$env:USERPROFILE\SecureVaultPHP"
+wsl -d Ubuntu-24.04 -- php tools/check.php
+
+Once all checks pass run this:
+wsl -d Ubuntu-24.04 -- php tools/launch.php
+
+Leave it open as is and open the following on your browser:
+http://127.0.0.1:8765/
+I kept the data\securevault.db file from my quick testing in there in case you wanted to see it, though if you wanted a fresh copy of the password manager just make a new data\securevault.db file and delete the old one.
+Master password is IL0V3CODING1 in case you wanted to use the test version.
+
 ## Overview
 
 SecureVault is a Python-based password manager designed to securely store and manage account credentials through modern cryptographic techniques.
